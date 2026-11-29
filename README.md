@@ -68,4 +68,4 @@ Update later with `claude plugin marketplace update starwars-claude-mods`.
 
 ## Developing
 
-Each mod installs on its own, so each carries a copy of `shared/side.ts` (the side's words and colors, and how it's detected) as `hooks/side.ts`. Edit `shared/side.ts`, then run `scripts/sync-side.sh`.
+Each mod installs on its own, so each carries a copy of `shared/side.ts` (the side's words and colors, and how it's detected) as `hooks/side.ts`. Edit `shared/side.ts`, then run `scripts/sync-side.sh`. To check that no copy has gone stale, run `scripts/check-side.sh`: it changes nothing, and fails listing every mod whose `hooks/side.ts` differs from `shared/side.ts`.
